@@ -1,0 +1,120 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.home-container {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+.ant-card {
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.ant-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.ant-card h2 {
+  color: #1890ff;
+  margin-bottom: 16px;
+}
+
+.ant-card p {
+  color: #666;
+}
+.ant-card-body {
+  color: #fafafa;
+}
+.ant-table-content {
+  color: #fafafa;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.white-text { color: #FFFFFF !important; }
+/* Remove global descendant white text; we'll target components explicitly */
+.white-text .ant-statistic-title { color: #FFFFFF !important; }
+.white-text .ant-statistic-content { color: #FFFFFF !important; }
+.white-text .ant-tag { color: #FFFFFF !important; background-color: rgba(142, 140, 140, 0.5) !important; }
+.white-text .ant-table-thead > tr > th { color: #FFFFFF !important; background: rgba(0,0,0,0.4) !important; }
+.white-text .ant-table-tbody > tr > td { color: #FFFFFF !important; background: transparent !important; } /* slight bg for rows */
+.white-text .ant-input,
+.white-text input { color: #000000 !important; }
+.white-text .ant-input::placeholder,
+.white-text input::placeholder { color: #666666 !important; }
+.white-text .ant-btn { color: #000000 !important; }
+.white-text .ant-btn-primary,
+.white-text .ant-btn-dangerous,
+.white-text .ant-btn-link { color: #FFFFFF !important; }
+.white-text .ant-card { box-shadow: 0 4px 12px rgba(207, 204, 204, 0.2); border-radius: 8px; }
+
+/* Override pagination colors inside Farmer Dashboard (white-text wrapper) */
+.white-text .ant-pagination .ant-pagination-item a { color: #000000 !important; }
+.white-text .ant-pagination .ant-pagination-item-active a { color: #000000 !important; }
+.white-text .ant-pagination .ant-pagination-item-link { color: #000000 !important; }
+
+/* Shared logout confirmation modal design */
+.logout-confirm-modal .ant-modal-content {
+  background-color: transparent !important;
+  border: 1px solid #b7eb8f;
+  border-radius: 12px;
+  box-shadow: inset 0 0 5px 5px rgb(107,144,60);
+   color:white; 
+   position: relative;
+   bottom: 275px;
+}
+.logout-confirm-modal .ant-modal-header,
+.logout-confirm-modal .ant-modal-title,
+.logout-confirm-modal .ant-modal-body {
+  color:white; /* black text */
+  background-color: transparent !important;
+
+}
+/* Ensure AntD Modal.confirm title and content are white */
+.logout-confirm-modal .ant-modal-confirm-title { color: #FFFFFF !important; }
+.logout-confirm-modal .ant-modal-confirm-content { color: #FFFFFF !important; }

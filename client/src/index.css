@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+    color:white;
+}
+
+.ant-table {
+  background: transparent;
+}
+
+.ant-table-container {
+  background: transparent;
+}
+
+.ant-table-header {
+  background: transparent;
+  color: white; /* Removed !important */
+}
+
+.ant-table-thead > tr > th {
+  background: transparent;
+  color: rgb(255, 255, 255); /* Removed !important */
+}
+
+.ant-table-tbody > tr > td {
+  background: transparent;
+  color: white; /* Removed !important */
+}
+
+.ant-table-row {
+  background: transparent;
+}
+
+.ant-table-wrapper,
+.ant-table,
+.ant-table-container,
+.ant-table-content,
+.ant-table-thead > tr > th,
+.ant-table-tbody > tr > td,
+.ant-table-row,
+.ant-table-cell {
+  background-color: transparent !important;
+  backgroundColor: rgba(255, 255, 255, 0.2), 
+ 
+}
+.ant-card-head-title {
+  color: white !important;
+}
